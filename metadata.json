@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mùa Nước Mặn 3D – Hành Trình Giữ Đất Cần Thơ",
+  "description": "Game web 3D tương tác giáo dục về xâm nhập mặn ở Cần Thơ (sông Hậu), kết hợp điều khiển cống ngăn mặn, trạm đo độ mặn, hội thoại phân nhánh cùng Bác Hai và giọng đọc tiếng Việt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
